@@ -1,0 +1,12 @@
+{
+  "name": "agrodash-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AgroDash AI-Assisted 10-Minute Agri-Supply Delivery & Guided Government Scheme Support Platform",
+  "scripts": {
+    "start": "node scripts/start-all.js",
+    "start:backend": "node scripts/start-backend.js",
+    "build": "npm --prefix agrodash-app run build && npm --prefix org-portal run build"
+  }
+}
