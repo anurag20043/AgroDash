@@ -4,8 +4,9 @@ import OrgLoginPage from './pages/OrgLoginPage';
 import OrgDashboard from './pages/OrgDashboard';
 
 export default function App() {
+  const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '') || '/';
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={base}>
       <Routes>
         <Route path="/login" element={<OrgLoginPage />} />
         <Route path="/" element={<OrgDashboard />} />

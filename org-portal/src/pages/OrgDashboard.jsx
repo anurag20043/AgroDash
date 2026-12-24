@@ -203,8 +203,8 @@ export default function OrgDashboard() {
           <div className="muted" style={{ fontSize: '0.73rem', marginBottom: 10 }}>
             {isAdmin ? 'Super Administrator' : 'Operations Lead'}
           </div>
-          <a href="http://localhost:5185" target="_blank" rel="noreferrer" className="btn btn-outline btn-sm" style={{ width: '100%', marginBottom: 8, textDecoration: 'none' }}>
-            <ExternalLink size={13} /> Open User App (:5185)
+          <a href={import.meta.env.PROD ? '/' : 'http://localhost:5185'} target={import.meta.env.PROD ? '_self' : '_blank'} rel="noreferrer" className="btn btn-outline btn-sm" style={{ width: '100%', marginBottom: 8, textDecoration: 'none' }}>
+            <ExternalLink size={13} /> Open User App
           </a>
           <button className="btn btn-outline btn-sm" style={{ width: '100%', color: '#fca5a5', borderColor: 'rgba(239,68,68,0.35)' }} onClick={() => { clearOrgSession(); navigate('/login'); }}>
             <LogOut size={13} /> Sign Out

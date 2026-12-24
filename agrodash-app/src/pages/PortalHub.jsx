@@ -105,8 +105,8 @@ export default function PortalHub() {
               </p>
             </div>
           </div>
-          <a href="http://localhost:5184" target="_blank" rel="noreferrer" className="btn btn-green">
-            Open Organisation Website (:5184) <ArrowRight size={15} />
+          <a href={import.meta.env.PROD ? '/org' : 'http://localhost:5184'} target={import.meta.env.PROD ? '_self' : '_blank'} rel="noreferrer" className="btn btn-green">
+            Open Organisation Website <ArrowRight size={15} />
           </a>
         </div>
       </div>
